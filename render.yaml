@@ -1,0 +1,20 @@
+# Render 免费层部署（无需银行卡）
+services:
+  - type: web
+    name: ur-relay-node
+    env: node
+    plan: free
+    buildCommand: npm install
+    startCommand: node server.js
+    healthCheckPath: /health
+    envVars:
+      - key: VLESS_UUID
+        value: d4c13be3-19a6-46c8-8e3a-6becd586b1f6
+      - key: UR_TOKEN
+        sync: false # 部署时在 Render 面板里填真实 token，不要写进仓库
+      - key: UR_EDGE_HOST
+        value: by-us-fmt-5-edge-3.bringyour.com
+      - key: UR_EDGE_PORT
+        value: "7173"
+      - key: UR_TLS
+        value: "true"

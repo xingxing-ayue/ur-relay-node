@@ -1,0 +1,1 @@
+{"dependencies":{"ws":"^8.18.0"},"description":"VLESS over WebSocket relay to a URnetwork residential proxy (Node.js version of the Cloudflare Worker relay)","engines":{"node":">=18"},"main":"server.js","name":"ur-relay-node","scripts":{"start":"node server.js","test":"node test-mock.js"},"version":"1.0.0"}
