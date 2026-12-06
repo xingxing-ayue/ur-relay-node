@@ -1,0 +1,34 @@
+proxies:
+  - name: UR-Cloady-主力
+    type: vless
+    server: ur-relay-node-qif98ol9-xingxing-ayue.cloady.io
+    port: 443
+    uuid: d4c13be3-19a6-46c8-8e3a-6becd586b1f6
+    tls: true
+    network: ws
+    ws-opts:
+      path: /vless
+      headers:
+        Host: ur-relay-node-qif98ol9-xingxing-ayue.cloady.io
+  - name: UR-Worker-备用1
+    type: vless
+    server: ur-relay6.ge10yue12.workers.dev
+    port: 443
+    uuid: d4c13be3-19a6-46c8-8e3a-6becd586b1f6
+    tls: true
+    network: ws
+    ws-opts:
+      path: /vless
+      headers:
+        Host: ur-relay6.ge10yue12.workers.dev
+  - name: UR-Railway-备用2
+    type: vless
+    server: ur-relay-node-production.up.railway.app
+    port: 443
+    uuid: d4c13be3-19a6-46c8-8e3a-6becd586b1f6
+    tls: true
+    network: ws
+    ws-opts:
+      path: /vless
+      headers:
+        Host: ur-relay-node-production.up.railway.app
